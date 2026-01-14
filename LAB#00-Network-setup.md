@@ -7,9 +7,9 @@ SEC-350-02, [Date]
 `Overview:`
 Network setup of basic environment. 
 
-## Trouble Shooting:`
+## Trouble Shooting:
 
 
-## Network Diagram:`
+## Network Diagram:
 
-### More Knowledge Required:`
+### More Knowledge Required:
