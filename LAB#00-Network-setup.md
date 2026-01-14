@@ -7,9 +7,9 @@ SEC-350-02, [Date]
 `Overview:`
 Network setup of basic environment. 
 
-## Logins for future labs:`
-
-
 ## Trouble Shooting:`
 
-### What to learn more about:`
+
+## Network Diagram:`
+
+### More Knowledge Required:`
