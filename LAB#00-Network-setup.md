@@ -2,9 +2,10 @@ Michael Sargent
 SEC-350-02, [Date]
 
 -----
-#  [Lab name] ,Tech Journal
+#  LAB-00 ,Tech Journal
 -----
 `Overview:`
+Network set of basic environment. 
 
 ## Logins for future labs:`
 
