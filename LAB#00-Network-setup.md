@@ -14,3 +14,14 @@ Firstly I configured adapters through ProxMox to have the relevant interfaces on
 ## Network Diagram:
 
 ### More Knowledge Required:
+
+- Allow Ports 514 TCP/UDP through:
+  - Allow TCP port 514 permanently
+``` sudo firewall-cmd --zone=public --add-port=514/tcp --permanent ```
+  - Allow UDP port 514 permanently
+``` sudo firewall-cmd --zone=public --add-port=514/udp --permanent ```
+  - Reload the firewall to make the changes active
+``` sudo firewall-cmd --reload ```
+  - Verify the rules are applied
+``` sudo firewall-cmd --list-all ```
+
