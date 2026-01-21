@@ -9,9 +9,14 @@ Network setup of basic environment.
 
 Firstly I configured adapters through ProxMox to have the relevant interfaces on the FW, This required adding two more network adapters to the box, the interfaces added were the WAN, LAN, and DMZ to the firewall.
 ## Trouble Shooting:
+Had the issue that my rw01 box could not ssh to the web01 box, could nto find the issues. 
+looked at firewall misconfiguration and ssh ports not configured as well as root login permissions.
+in the end a redeployment/redo of the lab solved the issue, I am suppesting a error with the VM and not with my set up.
 
 
 ## Network Diagram:
+
+
 
 ### More Knowledge Required:
 
