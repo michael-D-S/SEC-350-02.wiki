@@ -25,3 +25,7 @@ Firstly I configured adapters through ProxMox to have the relevant interfaces on
   - Verify the rules are applied
 ``` sudo firewall-cmd --list-all ```
 
+- Add http and https to web server firewall:
+  - ``` sudo firewall-cmd --permanent --add-service=http ```
+  - ``` sudo firewall-cmd --permanent --add-service=https ```
+  - ``` sudo firewall-cmd --reload ```
