@@ -1,22 +1,21 @@
-Michael Sargent
+image::url[alt]Michael Sargent
 SEC-350-02, [Date]
 
 -----
-#  LAB-00 ,Tech Journal
+#  LAB-01 ,Tech Journal
 -----
 `Overview:`
-Network setup of basic environment. 
 
-Firstly I configured adapters through ProxMox to have the relevant interfaces on the FW, This required adding two more network adapters to the box, the interfaces added were the WAN, LAN, and DMZ to the firewall.
+Lab 01 established the foundational network infrastructure by connecting three network segments (WAN, DMZ, and LAN) through a VyOS firewall/router and deploying initial services in the DMZ.
+
 ## Trouble Shooting:
 Had the issue that my rw01 box could not ssh to the web01 box, could nto find the issues. 
 looked at firewall misconfiguration and ssh ports not configured as well as root login permissions.
-in the end a redeployment/redo of the lab solved the issue, I am suppesting a error with the VM and not with my set up.
+in the end a redeployment/redo of the lab solved the issue, I am suspecting a error with the VM and not with my set up.
 
 
 ## Network Diagram:
-
-
+<img width="595" height="447" alt="image" src="https://github.com/user-attachments/assets/47c2bb13-0504-4463-a458-5627908d8e80" />
 
 ### More Knowledge Required:
 
