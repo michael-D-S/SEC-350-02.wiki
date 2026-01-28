@@ -1,9 +1,3 @@
-image::url[alt]Michael Sargent
-SEC-350-02, [Date]
-
------
-#  LAB-01 ,Tech Journal
------
 `Overview:`
 
 Lab 01 established the foundational network infrastructure by connecting three network segments (WAN, DMZ, and LAN) through a VyOS firewall/router and deploying initial services in the DMZ.
