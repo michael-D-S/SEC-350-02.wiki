@@ -1,6 +1,6 @@
 `Overview:`
 
-Lab 01 established the foundational network infrastructure by connecting three network segments (WAN, DMZ, and LAN) through a VyOS firewall/router and deploying initial services in the DMZ.
+Standardizing time zones and setting up logging within Log01-michael.
 
 ## Trouble Shooting:
 Had the issue that I struggled to find the actual house of the log files as I was looking for a "test" directory that it was housed in when infact it was in a different directory all together. /var/log/remote-syslog/wed01-michael/2026.01.27.I.log
