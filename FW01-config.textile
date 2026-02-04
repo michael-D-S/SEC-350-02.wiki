@@ -1,0 +1,42 @@
+set interfaces ethernet eth0 address '10.0.17.125/24'
+set interfaces ethernet eth0 description 'SEC350-WAN'
+set interfaces ethernet eth0 offload gro
+set interfaces ethernet eth0 offload gso
+set interfaces ethernet eth0 offload sg
+set interfaces ethernet eth0 offload tso
+set interfaces ethernet eth1 address '172.16.150.2/24'
+set interfaces ethernet eth1 description 'LAN'
+set interfaces ethernet eth2 address '172.16.50.2/29'
+set interfaces ethernet eth2 description 'DMZ'
+set nat source rule 10 description 'NAT From DMZ to WAN'
+set nat source rule 10 outbound-interface name 'eth0'
+set nat source rule 10 source address '172.16.50.0/29'
+set nat source rule 10 translation address 'masquerade'
+set nat source rule 20 description 'NAT For LAN'
+set nat source rule 20 outbound-interface name 'eth0'
+set nat source rule 20 source address '172.16.150.0/24'
+set nat source rule 20 translation address 'masquerade'
+set nat source rule 30 description 'NAT From MGMT to WAN'
+set nat source rule 30 outbound-interface name 'eth0'
+set nat source rule 30 source address '172.16.200.0/28'
+set nat source rule 30 translation address 'masquerade'
+set protocols rip interface eth1
+set protocols rip network '172.16.50.0/29'
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+set service dns forwarding allow-from '172.16.50.0/29'
+set service dns forwarding allow-from '172.16.150.0/24'
+set service dns forwarding listen-address '172.16.50.2'
+set service dns forwarding listen-address '172.16.150.2'
+set service dns forwarding system
+set system host-name 'fw01-michael'
+set system login operator-group default command-policy allow '*'
+set system login user deployer authentication encrypted-password '$6$rounds=656000$kZGG17SHOn6PYNb7$DE05q2Cul4BAnMqb0KVi6sGEDAkWrl2SOKWYOf3DMSF.bCFTEVEZyWen/6UYMSY7qo6jX51PaA0bWeKotPPRc1'
+set system login user deployer full-name 'deployer'
+set system login user newuser full-name 'deployer'
+set system login user newuswer disable
+set system login user vyos authentication encrypted-password '$6$rounds=656000$aSfg1f6OSRN6n4Kb$wNAOYIBQFVIMmifzTh/N.zsKfTfmjXkSUrY0l35aYXuy2FuqlWpzB6ZMPyULpoTZaQ1fLipZNzqqtzrKiPES2.'
+set system login user vyos authentication plaintext-password ''
+set system name-server '10.0.17.2'
+set system option reboot-on-upgrade-failure '5'
+set system syslog local facility all level 'info'
+set system syslog local facility local7 level 'debug'
