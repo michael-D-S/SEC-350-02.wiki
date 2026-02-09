@@ -193,3 +193,8 @@ sudo /var/ossec/bin/wazuh-control status
 - **All agent files**: Located under `/var/ossec/`
 - **Main config**: `/var/ossec/etc/ossec.conf`
 - **Logs**: `/var/ossec/logs/ossec.log`
+
+<!-- Wazuh Web loging -->
+<!-- https://<wazuh-dashboard-ip>
+User: admin
+Password: LroKj.w*3XVoIquM?W6s7UEnbk.oBsYh -->
