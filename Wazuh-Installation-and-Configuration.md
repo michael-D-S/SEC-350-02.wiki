@@ -197,4 +197,4 @@ sudo /var/ossec/bin/wazuh-control status
 <!-- Wazuh Web loging -->
 <!-- https://<wazuh-dashboard-ip>
 User: admin
-Password: LroKj.w*3XVoIquM?W6s7UEnbk.oBsYh -->
+Password: 6+p1Gk5f23UQYvpG6?SPOHaP8.kNlfXL -->
